@@ -1,0 +1,145 @@
+animations {
+  id: "idle"
+  images {
+    image: "/assets/character/idle/idle_down_1.png"
+  }
+  images {
+    image: "/assets/character/idle/idle_down_2.png"
+  }
+  images {
+    image: "/assets/character/idle/idle_down_3.png"
+  }
+  images {
+    image: "/assets/character/idle/idle_down_4.png"
+  }
+  images {
+    image: "/assets/character/idle/idle_down_5.png"
+  }
+  images {
+    image: "/assets/character/idle/idle_down_6.png"
+  }
+  images {
+    image: "/assets/character/idle/idle_down_7.png"
+  }
+  images {
+    image: "/assets/character/idle/idle_down_8.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 15
+}
+animations {
+  id: "left"
+  images {
+    image: "/assets/character/left/run_left_1.png"
+  }
+  images {
+    image: "/assets/character/left/run_left_2.png"
+  }
+  images {
+    image: "/assets/character/left/run_left_3.png"
+  }
+  images {
+    image: "/assets/character/left/run_left_4.png"
+  }
+  images {
+    image: "/assets/character/left/run_left_5.png"
+  }
+  images {
+    image: "/assets/character/left/run_left_6.png"
+  }
+  images {
+    image: "/assets/character/left/run_left_7.png"
+  }
+  images {
+    image: "/assets/character/left/run_left_8.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 15
+}
+animations {
+  id: "right"
+  images {
+    image: "/assets/character/right/run_right_1.png"
+  }
+  images {
+    image: "/assets/character/right/run_right_2.png"
+  }
+  images {
+    image: "/assets/character/right/run_right_3.png"
+  }
+  images {
+    image: "/assets/character/right/run_right_4.png"
+  }
+  images {
+    image: "/assets/character/right/run_right_5.png"
+  }
+  images {
+    image: "/assets/character/right/run_right_6.png"
+  }
+  images {
+    image: "/assets/character/right/run_right_7.png"
+  }
+  images {
+    image: "/assets/character/right/run_right_8.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 15
+}
+animations {
+  id: "up"
+  images {
+    image: "/assets/character/up/run_up_1.png"
+  }
+  images {
+    image: "/assets/character/up/run_up_2.png"
+  }
+  images {
+    image: "/assets/character/up/run_up_3.png"
+  }
+  images {
+    image: "/assets/character/up/run_up_4.png"
+  }
+  images {
+    image: "/assets/character/up/run_up_5.png"
+  }
+  images {
+    image: "/assets/character/up/run_up_6.png"
+  }
+  images {
+    image: "/assets/character/up/run_up_7.png"
+  }
+  images {
+    image: "/assets/character/up/run_up_8.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 15
+}
+animations {
+  id: "down"
+  images {
+    image: "/assets/character/down/run_down_1.png"
+  }
+  images {
+    image: "/assets/character/down/run_down_2.png"
+  }
+  images {
+    image: "/assets/character/down/run_down_3.png"
+  }
+  images {
+    image: "/assets/character/down/run_down_4.png"
+  }
+  images {
+    image: "/assets/character/down/run_down_5.png"
+  }
+  images {
+    image: "/assets/character/down/run_down_6.png"
+  }
+  images {
+    image: "/assets/character/down/run_down_7.png"
+  }
+  images {
+    image: "/assets/character/down/run_down_8.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 15
+}

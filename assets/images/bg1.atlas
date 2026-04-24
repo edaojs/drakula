@@ -1,0 +1,4 @@
+images {
+  image: "/assets/images/bg01.png"
+}
+extrude_borders: 2
